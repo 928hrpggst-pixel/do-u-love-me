@@ -1,0 +1,2179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Do U Luv Me? 💗</title>
+
+
+    <style>
+
+        @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap');
+
+
+        * {
+            box-sizing: border-box;
+        }
+
+
+        html,
+        body {
+
+            width: 100%;
+            height: 100%;
+
+            margin: 0;
+            padding: 0;
+
+            overflow: hidden;
+
+        }
+
+
+        body {
+
+            font-family: "Fredoka", sans-serif;
+
+            background:
+                linear-gradient(
+                    180deg,
+                    #ffd8ea 0%,
+                    #f4dcff 45%,
+                    #cdefff 100%
+                );
+
+        }
+
+
+
+        /* =========================================
+           BACKGROUND
+        ========================================= */
+
+
+        .background {
+
+            position: fixed;
+
+            inset: 0;
+
+            width: 100%;
+            height: 100%;
+
+            overflow: hidden;
+
+            pointer-events: none;
+
+            z-index: 1;
+
+        }
+
+
+
+        /* SUN */
+
+        .sun {
+
+            position: absolute;
+
+            top: 5%;
+            right: 8%;
+
+            font-size: 75px;
+
+            animation:
+                sunFloat 4s ease-in-out infinite;
+
+        }
+
+
+        @keyframes sunFloat {
+
+            0%,
+            100% {
+
+                transform:
+                    translateY(0);
+
+            }
+
+            50% {
+
+                transform:
+                    translateY(-12px);
+
+            }
+
+        }
+
+
+
+        /* CLOUDS */
+
+        .cloud {
+
+            position: absolute;
+
+            font-size: 55px;
+
+            opacity: 0.75;
+
+            white-space: nowrap;
+
+            animation:
+                cloudMove linear infinite;
+
+        }
+
+
+        .cloud1 {
+
+            top: 10%;
+            left: -150px;
+
+            animation-duration:
+                28s;
+
+        }
+
+
+        .cloud2 {
+
+            top: 25%;
+            left: -200px;
+
+            animation-duration:
+                36s;
+
+            animation-delay:
+                7s;
+
+        }
+
+
+        .cloud3 {
+
+            top: 5%;
+            left: -250px;
+
+            animation-duration:
+                32s;
+
+            animation-delay:
+                14s;
+
+        }
+
+
+        @keyframes cloudMove {
+
+            from {
+
+                transform:
+                    translateX(-200px);
+
+            }
+
+            to {
+
+                transform:
+                    translateX(120vw);
+
+            }
+
+        }
+
+
+
+        /* =========================================
+           PALM TREES
+        ========================================= */
+
+
+        .palm {
+
+            position: absolute;
+
+            bottom: -5px;
+
+            font-size: 90px;
+
+        }
+
+
+        .palm1 {
+
+            left: 1%;
+
+            animation:
+                palmMove 3s ease-in-out infinite;
+
+        }
+
+
+        .palm2 {
+
+            right: 1%;
+
+            font-size: 105px;
+
+            animation:
+                palmMove 4s ease-in-out infinite reverse;
+
+        }
+
+
+        @keyframes palmMove {
+
+            0%,
+            100% {
+
+                transform:
+                    rotate(-2deg);
+
+            }
+
+            50% {
+
+                transform:
+                    rotate(2deg);
+
+            }
+
+        }
+
+
+
+        /* =========================================
+           DINOSAURS
+        ========================================= */
+
+
+        .dino {
+
+            position: absolute;
+
+            bottom: 8%;
+            left: -150px;
+
+            font-size: 70px;
+
+            white-space: nowrap;
+
+            animation:
+                dinoWalk linear infinite;
+
+        }
+
+
+        .dino1 {
+
+            animation-duration:
+                20s;
+
+        }
+
+
+        .dino2 {
+
+            bottom: 16%;
+
+            font-size: 50px;
+
+            animation-duration:
+                27s;
+
+            animation-delay:
+                5s;
+
+        }
+
+
+        .dino3 {
+
+            bottom: 5%;
+
+            font-size: 85px;
+
+            animation-duration:
+                31s;
+
+            animation-delay:
+                11s;
+
+        }
+
+
+        @keyframes dinoWalk {
+
+            0% {
+
+                transform:
+                    translateX(-150px);
+
+            }
+
+            45% {
+
+                transform:
+                    translateX(50vw);
+
+            }
+
+            48% {
+
+                transform:
+                    translateX(50vw)
+                    translateY(-15px);
+
+            }
+
+            51% {
+
+                transform:
+                    translateX(50vw);
+
+            }
+
+            100% {
+
+                transform:
+                    translateX(120vw);
+
+            }
+
+        }
+
+
+
+        /* =========================================
+           ELEPHANTS
+        ========================================= */
+
+
+        .elephant {
+
+            position: absolute;
+
+            bottom: 7%;
+            left: -150px;
+
+            font-size: 75px;
+
+            white-space: nowrap;
+
+            animation:
+                elephantWalk linear infinite;
+
+        }
+
+
+        .elephant1 {
+
+            animation-duration:
+                25s;
+
+            animation-delay:
+                3s;
+
+        }
+
+
+        .elephant2 {
+
+            bottom: 18%;
+
+            font-size: 55px;
+
+            animation-duration:
+                31s;
+
+            animation-delay:
+                13s;
+
+        }
+
+
+        @keyframes elephantWalk {
+
+            0% {
+
+                transform:
+                    translateX(-180px);
+
+            }
+
+            50% {
+
+                transform:
+                    translateX(55vw);
+
+            }
+
+            53% {
+
+                transform:
+                    translateX(55vw)
+                    translateY(-10px);
+
+            }
+
+            100% {
+
+                transform:
+                    translateX(120vw);
+
+            }
+
+        }
+
+
+
+        /* =========================================
+           BUTTERFLIES
+        ========================================= */
+
+
+        .butterfly {
+
+            position: absolute;
+
+            font-size: 25px;
+
+            animation:
+                butterflyFly 8s ease-in-out infinite;
+
+        }
+
+
+        .b1 {
+
+            left: 10%;
+            top: 45%;
+
+        }
+
+
+        .b2 {
+
+            left: 80%;
+            top: 50%;
+
+            animation-delay:
+                2s;
+
+        }
+
+
+        .b3 {
+
+            left: 30%;
+            top: 15%;
+
+            animation-delay:
+                4s;
+
+        }
+
+
+        @keyframes butterflyFly {
+
+            0%,
+            100% {
+
+                transform:
+                    translate(0, 0)
+                    rotate(-5deg);
+
+            }
+
+            25% {
+
+                transform:
+                    translate(30px, -30px)
+                    rotate(5deg);
+
+            }
+
+            50% {
+
+                transform:
+                    translate(-20px, -60px)
+                    rotate(-5deg);
+
+            }
+
+            75% {
+
+                transform:
+                    translate(40px, -20px)
+                    rotate(5deg);
+
+            }
+
+        }
+
+
+
+        /* =========================================
+           FLOWERS
+        ========================================= */
+
+
+        .flower {
+
+            position: absolute;
+
+            bottom: 0;
+
+            font-size: 35px;
+
+            animation:
+                flowerMove 2.5s ease-in-out infinite;
+
+        }
+
+
+        .f1 {
+            left: 15%;
+        }
+
+
+        .f2 {
+
+            left: 25%;
+
+            animation-delay:
+                0.5s;
+
+        }
+
+
+        .f3 {
+
+            right: 20%;
+
+            animation-delay:
+                1s;
+
+        }
+
+
+        .f4 {
+
+            right: 12%;
+
+            animation-delay:
+                1.5s;
+
+        }
+
+
+        @keyframes flowerMove {
+
+            0%,
+            100% {
+
+                transform:
+                    rotate(-3deg);
+
+            }
+
+            50% {
+
+                transform:
+                    rotate(3deg);
+
+            }
+
+        }
+
+
+
+        /* =========================================
+           MAIN CARD
+        ========================================= */
+
+
+        .card {
+
+            position: fixed;
+
+            z-index: 20;
+
+            width: min(90%, 480px);
+
+            left: 50%;
+            top: 50%;
+
+            transform:
+                translate(-50%, -50%);
+
+            padding:
+                40px 30px;
+
+            text-align:
+                center;
+
+            background:
+                rgba(255,255,255,0.82);
+
+            backdrop-filter:
+                blur(15px);
+
+            -webkit-backdrop-filter:
+                blur(15px);
+
+            border:
+                3px solid
+                rgba(255,255,255,0.85);
+
+            border-radius:
+                40px;
+
+            box-shadow:
+                0 25px 70px
+                rgba(120,80,150,0.20);
+
+        }
+
+
+
+        /* =========================================
+           TOP ANIMALS
+        ========================================= */
+
+
+        .top-animals {
+
+            font-size:
+                52px;
+
+            letter-spacing:
+                7px;
+
+            animation:
+                animalBounce 2s ease-in-out infinite;
+
+        }
+
+
+        @keyframes animalBounce {
+
+            0%,
+            100% {
+
+                transform:
+                    translateY(0);
+
+            }
+
+            50% {
+
+                transform:
+                    translateY(-8px);
+
+            }
+
+        }
+
+
+
+        /* =========================================
+           TEXT
+        ========================================= */
+
+
+        h1 {
+
+            margin:
+                18px 0 10px;
+
+            color:
+                #e85c91;
+
+            font-size:
+                clamp(34px, 9vw, 52px);
+
+            font-weight:
+                700;
+
+            text-align:
+                center;
+
+            line-height:
+                1.1;
+
+        }
+
+
+        .small-text {
+
+            color:
+                #a16a95;
+
+            font-size:
+                18px;
+
+            text-align:
+                center;
+
+            margin-bottom:
+                30px;
+
+        }
+
+
+
+        /* =========================================
+           BUTTONS
+        ========================================= */
+
+
+        .buttons {
+
+            position:
+                relative;
+
+            width:
+                100%;
+
+            height:
+                70px;
+
+            display:
+                flex;
+
+            justify-content:
+                center;
+
+            align-items:
+                center;
+
+            gap:
+                18px;
+
+        }
+
+
+        button {
+
+            border:
+                none;
+
+            border-radius:
+                50px;
+
+            padding:
+                15px 30px;
+
+            font-family:
+                inherit;
+
+            font-size:
+                18px;
+
+            font-weight:
+                600;
+
+            cursor:
+                pointer;
+
+            transition:
+                transform 0.2s ease;
+
+        }
+
+
+        #yes {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #ff7caf,
+                    #ed5794
+                );
+
+            color:
+                white;
+
+            box-shadow:
+                0 10px 25px
+                rgba(237,87,148,0.30);
+
+        }
+
+
+        #yes:hover {
+
+            transform:
+                scale(1.12)
+                rotate(-2deg);
+
+        }
+
+
+        #no {
+
+            background:
+                white;
+
+            color:
+                #e85c91;
+
+            border:
+                2px solid
+                #f3a6c5;
+
+        }
+
+
+
+        /* =========================================
+           CONFIRMATION SCREEN
+        ========================================= */
+
+
+        .confirm {
+
+            display:
+                none;
+
+        }
+
+
+        .confirm h1 {
+
+            font-size:
+                clamp(30px, 8vw, 45px);
+
+        }
+
+
+        .confirm-buttons {
+
+            display:
+                flex;
+
+            justify-content:
+                center;
+
+            gap:
+                15px;
+
+            margin-top:
+                25px;
+
+        }
+
+
+        #finalNo {
+
+            background:
+                #ff7caf;
+
+            color:
+                white;
+
+        }
+
+
+        #backButton {
+
+            background:
+                white;
+
+            color:
+                #e85c91;
+
+            border:
+                2px solid
+                #f3a6c5;
+
+        }
+
+
+
+        /* =========================================
+           LOVE QUESTION
+        ========================================= */
+
+
+        .love-question {
+
+            display:
+                none;
+
+        }
+
+
+        .love-question h1 {
+
+            font-size:
+                clamp(30px, 8vw, 46px);
+
+        }
+
+
+        .love-options {
+
+            display:
+                flex;
+
+            flex-direction:
+                column;
+
+            gap:
+                15px;
+
+            margin-top:
+                25px;
+
+        }
+
+
+        .love-option {
+
+            width:
+                100%;
+
+            background:
+                white;
+
+            color:
+                #e85c91;
+
+            border:
+                2px solid
+                #f3a6c5;
+
+        }
+
+
+        .love-option:hover {
+
+            transform:
+                scale(1.04);
+
+        }
+
+
+
+        /* =========================================
+           SUCCESS
+        ========================================= */
+
+
+        .success {
+
+            display:
+                none;
+
+        }
+
+
+        .success h1 {
+
+            font-size:
+                clamp(38px, 10vw, 58px);
+
+        }
+
+
+        .love-text {
+
+            color:
+                #99628e;
+
+            font-size:
+                22px;
+
+            line-height:
+                1.6;
+
+            text-align:
+                center;
+
+        }
+
+
+        .main-heart {
+
+            font-size:
+                75px;
+
+            text-align:
+                center;
+
+            animation:
+                heartBeat 1s infinite;
+
+        }
+
+
+        @keyframes heartBeat {
+
+            0%,
+            100% {
+
+                transform:
+                    scale(1)
+                    rotate(0deg);
+
+            }
+
+            50% {
+
+                transform:
+                    scale(1.18)
+                    rotate(5deg);
+
+            }
+
+        }
+
+
+
+        /* =========================================
+           SAD SCREEN
+        ========================================= */
+
+
+        .sad {
+
+            display:
+                none;
+
+        }
+
+
+        .sad-face {
+
+            font-size:
+                75px;
+
+            animation:
+                sadBounce 1.5s ease-in-out infinite;
+
+        }
+
+
+        @keyframes sadBounce {
+
+            0%,
+            100% {
+
+                transform:
+                    translateY(0);
+
+            }
+
+            50% {
+
+                transform:
+                    translateY(-8px);
+
+            }
+
+        }
+
+
+        .sad h1 {
+
+            color:
+                #8d7a9d;
+
+            font-size:
+                clamp(30px, 8vw, 46px);
+
+        }
+
+
+        .sad p {
+
+            color:
+                #9b8aa8;
+
+            font-size:
+                20px;
+
+        }
+
+
+
+        /* =========================================
+           FLYING EMOJIS
+        ========================================= */
+
+
+        .flying {
+
+            position:
+                fixed;
+
+            top:
+                -50px;
+
+            z-index:
+                100;
+
+            pointer-events:
+                none;
+
+            font-size:
+                30px;
+
+            animation:
+                flyingDown linear forwards;
+
+        }
+
+
+        @keyframes flyingDown {
+
+            from {
+
+                transform:
+                    translateY(0)
+                    rotate(0deg);
+
+                opacity:
+                    1;
+
+            }
+
+            to {
+
+                transform:
+                    translateY(115vh)
+                    rotate(720deg);
+
+                opacity:
+                    0;
+
+            }
+
+        }
+
+
+
+        /* =========================================
+           MOBILE
+        ========================================= */
+
+
+        @media (max-width: 600px) {
+
+            .card {
+
+                width:
+                    88%;
+
+                padding:
+                    32px 18px;
+
+            }
+
+
+            .top-animals {
+
+                font-size:
+                    42px;
+
+                letter-spacing:
+                    3px;
+
+            }
+
+
+            h1 {
+
+                font-size:
+                    35px;
+
+            }
+
+
+            .small-text {
+
+                font-size:
+                    16px;
+
+            }
+
+
+            button {
+
+                padding:
+                    13px 24px;
+
+                font-size:
+                    16px;
+
+            }
+
+
+            .dino {
+
+                font-size:
+                    50px;
+
+            }
+
+
+            .elephant {
+
+                font-size:
+                    55px;
+
+            }
+
+
+            .palm {
+
+                font-size:
+                    65px;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+
+<body>
+
+
+
+    <!-- =========================================
+         BACKGROUND
+    ========================================= -->
+
+
+    <div class="background">
+
+
+        <div class="sun">
+            ☀️
+        </div>
+
+
+        <div class="cloud cloud1">
+            ☁️
+        </div>
+
+
+        <div class="cloud cloud2">
+            ☁️
+        </div>
+
+
+        <div class="cloud cloud3">
+            ☁️
+        </div>
+
+
+        <div class="palm palm1">
+            🌴
+        </div>
+
+
+        <div class="palm palm2">
+            🌴
+        </div>
+
+
+        <div class="dino dino1">
+            🦖
+        </div>
+
+
+        <div class="dino dino2">
+            🦕
+        </div>
+
+
+        <div class="dino dino3">
+            🦖
+        </div>
+
+
+        <div class="elephant elephant1">
+            🐘
+        </div>
+
+
+        <div class="elephant elephant2">
+            🐘
+        </div>
+
+
+        <div class="butterfly b1">
+            🦋
+        </div>
+
+
+        <div class="butterfly b2">
+            🦋
+        </div>
+
+
+        <div class="butterfly b3">
+            🦋
+        </div>
+
+
+        <div class="flower f1">
+            🌸
+        </div>
+
+
+        <div class="flower f2">
+            🌼
+        </div>
+
+
+        <div class="flower f3">
+            🌷
+        </div>
+
+
+        <div class="flower f4">
+            🌸
+        </div>
+
+
+    </div>
+
+
+
+    <!-- =========================================
+         FIRST QUESTION
+    ========================================= -->
+
+
+    <div
+        class="card"
+        id="questionCard"
+    >
+
+
+        <div class="top-animals">
+
+            🦖 🐘 🦕 🐘
+
+        </div>
+
+
+        <h1>
+
+            do u luv me? 💗
+
+        </h1>
+
+
+        <div class="small-text">
+
+            choose wisely... 🌸✨
+
+        </div>
+
+
+        <div class="buttons">
+
+
+            <button id="yes">
+
+                YESSS 💕
+
+            </button>
+
+
+            <button id="no">
+
+                NOOO 🙃
+
+            </button>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- =========================================
+         CONFIRMATION
+    ========================================= -->
+
+
+    <div
+        class="card confirm"
+        id="confirmCard"
+    >
+
+
+        <div class="top-animals">
+
+            🐘 🦖 💭 🦕
+
+        </div>
+
+
+        <h1>
+
+            Are you sure? 💗
+
+        </h1>
+
+
+        <div class="small-text">
+
+            Is that your final answer? 🌸
+
+        </div>
+
+
+        <div class="confirm-buttons">
+
+
+            <button id="finalNo">
+
+                YES, FINAL ANSWER 🙃
+
+            </button>
+
+
+            <button id="backButton">
+
+                WAIT... 💗
+
+            </button>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- =========================================
+         HOW MUCH DO YOU LOVE ME?
+    ========================================= -->
+
+
+    <div
+        class="card love-question"
+        id="loveQuestion"
+    >
+
+
+        <div class="top-animals">
+
+            🦖 🐘 🦕 💗
+
+        </div>
+
+
+        <h1>
+
+            How much do you love me? 💗
+
+        </h1>
+
+
+        <div class="small-text">
+
+            choose carefully... ✨
+
+        </div>
+
+
+        <div class="love-options">
+
+
+            <button
+                class="love-option"
+                id="hammerhead"
+            >
+
+                🦈 Hammerhead Shark
+
+            </button>
+
+
+            <button
+                class="love-option"
+                id="brachiosaurus"
+            >
+
+                🦕 Brachiosaurus
+
+            </button>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- =========================================
+         HAPPY RESULT
+    ========================================= -->
+
+
+    <div
+        class="card success"
+        id="successCard"
+    >
+
+
+        <div class="main-heart">
+
+            💗
+
+        </div>
+
+
+        <h1>
+
+            UUUWWWEEEE!! 💕✨
+
+        </h1>
+
+
+        <div class="love-text">
+
+
+            <p>
+
+                I LUVVVV U TUUUUU 💗💗💗
+
+            </p>
+
+
+            <p>
+
+                hehehe i knew it 😌🌸
+
+            </p>
+
+
+            <p>
+
+                🦖 🐘 🦕 🦋 ✨
+
+            </p>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- =========================================
+         SAD RESULT
+    ========================================= -->
+
+
+    <div
+        class="card sad"
+        id="sadCard"
+    >
+
+
+        <div class="sad-face">
+
+            😭
+
+        </div>
+
+
+        <h1>
+
+            WHY DO U HATE ME? 💔
+
+        </h1>
+
+
+        <p>
+
+            I thought you loved me... 🥲
+
+        </p>
+
+
+        <p>
+
+            Hammerhead Shark?! Really?! 🦈
+
+        </p>
+
+
+    </div>
+
+
+
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================= -->
+
+
+    <script>
+
+
+        const questionCard =
+            document.getElementById(
+                "questionCard"
+            );
+
+
+        const confirmCard =
+            document.getElementById(
+                "confirmCard"
+            );
+
+
+        const loveQuestion =
+            document.getElementById(
+                "loveQuestion"
+            );
+
+
+        const successCard =
+            document.getElementById(
+                "successCard"
+            );
+
+
+        const sadCard =
+            document.getElementById(
+                "sadCard"
+            );
+
+
+        const yesButton =
+            document.getElementById(
+                "yes"
+            );
+
+
+        const noButton =
+            document.getElementById(
+                "no"
+            );
+
+
+        const finalNo =
+            document.getElementById(
+                "finalNo"
+            );
+
+
+        const backButton =
+            document.getElementById(
+                "backButton"
+            );
+
+
+        const hammerhead =
+            document.getElementById(
+                "hammerhead"
+            );
+
+
+        const brachiosaurus =
+            document.getElementById(
+                "brachiosaurus"
+            );
+
+
+
+        /* =========================================
+           NO BUTTON
+           ONLY MOVES AROUND THE SCREEN
+        ========================================= */
+
+
+        function escapeNo() {
+
+
+            const buttonWidth =
+                noButton.offsetWidth;
+
+
+            const buttonHeight =
+                noButton.offsetHeight;
+
+
+            /*
+                Keep the button inside
+                the central area of the screen.
+            */
+
+
+            const minX =
+                window.innerWidth * 0.20;
+
+
+            const maxX =
+                window.innerWidth * 0.80
+                - buttonWidth;
+
+
+            const minY =
+                window.innerHeight * 0.20;
+
+
+            const maxY =
+                window.innerHeight * 0.75
+                - buttonHeight;
+
+
+            const x =
+                minX
+                +
+                Math.random()
+                * Math.max(
+                    20,
+                    maxX - minX
+                );
+
+
+            const y =
+                minY
+                +
+                Math.random()
+                * Math.max(
+                    20,
+                    maxY - minY
+                );
+
+
+            noButton.style.position =
+                "fixed";
+
+
+            noButton.style.left =
+                x + "px";
+
+
+            noButton.style.top =
+                y + "px";
+
+
+        }
+
+
+
+        /* Mouse approaches NO */
+
+
+        noButton.addEventListener(
+            "mouseenter",
+            escapeNo
+        );
+
+
+
+        /* Phone touches NO */
+
+
+        noButton.addEventListener(
+            "touchstart",
+            function(event) {
+
+                event.preventDefault();
+
+                escapeNo();
+
+            }
+        );
+
+
+
+        /* Actual click */
+
+        noButton.addEventListener(
+            "click",
+            function(event) {
+
+                event.preventDefault();
+
+                showConfirmation();
+
+            }
+        );
+
+
+
+        /* =========================================
+           SHOW CONFIRMATION
+        ========================================= */
+
+
+        function showConfirmation() {
+
+
+            questionCard.style.display =
+                "none";
+
+
+            confirmCard.style.display =
+                "block";
+
+
+        }
+
+
+
+        /* =========================================
+           WAIT... GO BACK
+        ========================================= */
+
+
+        backButton.addEventListener(
+            "click",
+            function() {
+
+
+                confirmCard.style.display =
+                    "none";
+
+
+                questionCard.style.display =
+                    "block";
+
+
+                noButton.style.position =
+                    "relative";
+
+
+                noButton.style.left =
+                    "auto";
+
+
+                noButton.style.top =
+                    "auto";
+
+
+            }
+        );
+
+
+
+        /* =========================================
+           FINAL NO
+        ========================================= */
+
+
+        finalNo.addEventListener(
+            "click",
+            function() {
+
+
+                confirmCard.style.display =
+                    "none";
+
+
+                sadCard.style.display =
+                    "block";
+
+
+                createSadEmojis();
+
+
+            }
+        );
+
+
+
+        /* =========================================
+           FIRST YES
+        ========================================= */
+
+
+        yesButton.addEventListener(
+            "click",
+            function() {
+
+
+                questionCard.style.display =
+                    "none";
+
+
+                loveQuestion.style.display =
+                    "block";
+
+
+            }
+        );
+
+
+
+        /* =========================================
+           HAMMERHEAD
+        ========================================= */
+
+
+        hammerhead.addEventListener(
+            "click",
+            function() {
+
+
+                loveQuestion.style.display =
+                    "none";
+
+
+                sadCard.style.display =
+                    "block";
+
+
+                createSadEmojis();
+
+
+            }
+        );
+
+
+
+        /* =========================================
+           BRACHIOSAURUS
+        ========================================= */
+
+
+        brachiosaurus.addEventListener(
+            "click",
+            function() {
+
+
+                loveQuestion.style.display =
+                    "none";
+
+
+                successCard.style.display =
+                    "block";
+
+
+                createHappyEmojis();
+
+
+            }
+        );
+
+
+
+        /* =========================================
+           HAPPY EMOJIS
+        ========================================= */
+
+
+        function createHappyEmojis() {
+
+
+            const emojis = [
+
+                "💗",
+                "💕",
+                "💖",
+                "🦖",
+                "🦕",
+                "🐘",
+                "🦋",
+                "🌸",
+                "🌷",
+                "✨",
+                "🌼",
+                "🌴"
+
+            ];
+
+
+            for (
+                let i = 0;
+                i < 80;
+                i++
+            ) {
+
+
+                const item =
+                    document.createElement(
+                        "div"
+                    );
+
+
+                item.className =
+                    "flying";
+
+
+                item.innerHTML =
+                    emojis[
+                        Math.floor(
+                            Math.random()
+                            * emojis.length
+                        )
+                    ];
+
+
+                item.style.left =
+                    Math.random()
+                    * 100
+                    + "vw";
+
+
+                item.style.fontSize =
+                    20
+                    +
+                    Math.random()
+                    * 25
+                    +
+                    "px";
+
+
+                item.style.animationDuration =
+                    2
+                    +
+                    Math.random()
+                    * 4
+                    +
+                    "s";
+
+
+                item.style.animationDelay =
+                    Math.random()
+                    * 2
+                    +
+                    "s";
+
+
+                document.body.appendChild(
+                    item
+                );
+
+
+                setTimeout(
+                    function() {
+
+                        item.remove();
+
+                    },
+                    7000
+                );
+
+
+            }
+
+        }
+
+
+
+        /* =========================================
+           SAD EMOJIS
+        ========================================= */
+
+
+        function createSadEmojis() {
+
+
+            const emojis = [
+
+                "😭",
+                "🥲",
+                "💔",
+                "🦈",
+                "☁️"
+
+            ];
+
+
+            for (
+                let i = 0;
+                i < 35;
+                i++
+            ) {
+
+
+                const item =
+                    document.createElement(
+                        "div"
+                    );
+
+
+                item.className =
+                    "flying";
+
+
+                item.innerHTML =
+                    emojis[
+                        Math.floor(
+                            Math.random()
+                            * emojis.length
+                        )
+                    ];
+
+
+                item.style.left =
+                    Math.random()
+                    * 100
+                    +
+                    "vw";
+
+
+                item.style.fontSize =
+                    20
+                    +
+                    Math.random()
+                    * 25
+                    +
+                    "px";
+
+
+                item.style.animationDuration =
+                    3
+                    +
+                    Math.random()
+                    * 3
+                    +
+                    "s";
+
+
+                document.body.appendChild(
+                    item
+                );
+
+
+                setTimeout(
+                    function() {
+
+                        item.remove();
+
+                    },
+                    7000
+                );
+
+
+            }
+
+        }
+
+
+    </script>
+
+
+</body>
+
+</html>
